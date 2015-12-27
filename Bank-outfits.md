@@ -1,11 +1,11 @@
-Welcome to the Tomo wiki!
-Trainee 
-Boy  :
+Bank Outfits Codes.
+* Trainee 
+Boy  : hr-3163-61.ch-3077-1412-110.hd-180-1.lg-3257-110.sh-3089-63
 Girl :
 
 Banker
-Boy  :
-Girl :
+Boy  : 
+Girl : 
 
 Banker
 Boy  :
